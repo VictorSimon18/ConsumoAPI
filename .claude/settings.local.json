@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(.gradlew.bat assembleDebug)",
+      "Bash(cmd.exe /c \"cd /d D:\\\\PMDM\\\\Proyectos\\\\consumoAPI && gradlew.bat assembleDebug\")",
+      "Bash(cmd.exe /c \"D:\\\\PMDM\\\\Proyectos\\\\consumoAPI\\\\gradlew.bat -p D:\\\\PMDM\\\\Proyectos\\\\consumoAPI assembleDebug 2>&1\")",
+      "Bash(powershell.exe -Command \"Set-Location ''D:\\\\PMDM\\\\Proyectos\\\\consumoAPI''; .\\\\gradlew.bat assembleDebug 2>&1\")",
+      "Bash(powershell.exe -Command \"Remove-Item ''D:\\\\PMDM\\\\Proyectos\\\\consumoAPI\\\\app\\\\src\\\\main\\\\java\\\\com\\\\victor\\\\consumoapi\\\\RickAndMortyResponse.kt''; Remove-Item ''D:\\\\PMDM\\\\Proyectos\\\\consumoAPI\\\\app\\\\src\\\\main\\\\java\\\\com\\\\victor\\\\consumoapi\\\\RickAndMortyApi.kt''; Remove-Item ''D:\\\\PMDM\\\\Proyectos\\\\consumoAPI\\\\app\\\\src\\\\main\\\\java\\\\com\\\\victor\\\\consumoapi\\\\CharacterAdapter.kt''\")",
+      "Bash(powershell.exe -Command \"Remove-Item ''D:\\\\PMDM\\\\Proyectos\\\\consumoAPI\\\\app\\\\src\\\\main\\\\res\\\\layout\\\\item_character.xml''\")"
+    ]
+  }
+}
